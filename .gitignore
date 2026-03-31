@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data (ignore generated files)
+data/*.csv
+data/*.pkl
+data/*.log
+
+# Keep only static reference files
+!data/feature_names.txt
+
+# Mac
+.DS_Store
+
+# Env
+venv/
+.env
